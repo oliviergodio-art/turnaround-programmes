@@ -14,16 +14,15 @@
 
 ## 0. Ce que cette phase n'est pas
 
-*Objectif : poser les interdits avant les actions. Le lecteur pressé lira ce bloc et rien d'autre ; il doit suffire à éviter les erreurs non rattrapables.*
+L'immersion se joue autant sur ce qu'on s'interdit que sur ce qu'on fait. Une erreur de communication commise au démarrage se rattrape difficilement.
 
-Contenu attendu, sous forme de liste brève :
-- Pas de diagnostic. On cherche *qui fait quoi*, et ce qui pousse chacun à agir ainsi. Le diagnostic de la dérive attend : posé trop tôt, c'est déjà juger.
-- Pas d'attentes exprimées. On ne dit pas ce qu'on attend des gens.
-- Pas de rituel créé. On s'insère dans ce qui existe.
-- Pas de défense de son profil. Se faire connaître, oui ; se justifier, non.
-- Parler trop est *l'erreur fondamentale* : tout se joue au démarrage, et une erreur de communication à ce moment se rattrape difficilement.
+- **Pas de diagnostic.** On cherche qui fait quoi, et ce qui pousse chacun à agir ainsi. La dérive visible est une conséquence : ses causes sont plus profondes, et les nommer trop tôt, c'est déjà juger.
+- **Pas d'attentes exprimées.** Dire dès la première semaine ce qu'on attend des équipes, c'est poser un cadre avant d'avoir compris celui qui existe.
+- **Pas de nouveau rituel.** On s'insère dans les réunions en place, même celles qui paraissent inutiles. Leur inutilité est une information.
+- **Pas de défense de son profil.** On se présente, on ne se justifie pas.
+- **Pas de grands discours.** Trop parler est l'erreur fondamentale de cette phase. Dans le doute, on pose une question ou on se tait.
 
-✅ **[Prêt à écrire — la matière est suffisante]**
+**Une exception : l'urgence.** Si une crise est en cours à l'arrivée, on aide à la résoudre. L'action soude l'équipe et fait comprendre le programme plus vite que n'importe quelle réunion. Mais ce rôle reste temporaire : une fois la crise passée, l'immersion reprend. Celui qui s'installe en pompier s'épuise, et ne prévient pas la crise suivante.
 
 ---
 
