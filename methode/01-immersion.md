@@ -17,7 +17,7 @@
 *Objectif : poser les interdits avant les actions. Le lecteur pressé lira ce bloc et rien d'autre ; il doit suffire à éviter les erreurs non rattrapables.*
 
 Contenu attendu, sous forme de liste brève :
-- Pas de diagnostic. On cherche le *qui fait quoi*, pas encore le *pourquoi*. Chercher le pourquoi trop tôt, c'est déjà juger.
+- Pas de diagnostic. On cherche *qui fait quoi*, et ce qui pousse chacun à agir ainsi. Le diagnostic de la dérive attend : posé trop tôt, c'est déjà juger.
 - Pas d'attentes exprimées. On ne dit pas ce qu'on attend des gens.
 - Pas de rituel créé. On s'insère dans ce qui existe.
 - Pas de défense de son profil. Se faire connaître, oui ; se justifier, non.
