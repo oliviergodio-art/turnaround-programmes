@@ -7,5 +7,6 @@ Un fichier par cas. Chaque cas décrit un mécanisme de dérive, ce qu'il produi
 - [Ce qui fait qu'une gouvernance entend](01-gouvernance-qui-entend.md) — trois alertes, trois sorts différents : ce qui conduit une information jusqu'à une décision.
 - [Une mission pour des symptômes](02-une-mission-pour-des-symptomes.md) — le mandat décrit des symptômes : comment faire émerger le vrai problème, quand escalader, et quels murs ne jamais laisser arriver.
 - [Les voyants rouges après l'atterrissage](03-voyants-rouges-apres-atterrissage.md) — la crise est passée : comment sortir du rôle de pompier et rétablir la capacité à voir venir la suivante.
+- [La quête principale et les quêtes annexes](04-quete-principale-quetes-annexes.md) — le mandat dit quoi livrer, pas ce qu'il faut pour réussir : ce qu'on ajoute, et comment cela sert les projets suivants.
 
 D'autres cas suivront.
