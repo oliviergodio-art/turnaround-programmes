@@ -30,4 +30,4 @@ Le moment compte. Juste après la crise, la gouvernance écoute. Si la feuille d
 
 Dans une entreprise qui vient de perdre des marchés importants, un projet menacé est confié à un manager de projet pour le maintenir. Les escalades reçoivent chaque fois une réponse favorable. Il y a pourtant des décalages, et d'autres feux à éteindre. Mais le pire est toujours évité.
 
-Une feuille de route n'empêche pas tous les feux. Elle empêche qu'un feu devienne une catastrophe. Quand le projet s'écarte du plan, le réflexe est de l'y ramener. C'est souvent pire. Mieux vaut construire un nouveau plan pour le même objectif.
+Une feuille de route n'empêche pas tous les feux. Elle empêche qu'un feu devienne une catastrophe.
