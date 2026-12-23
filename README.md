@@ -1,36 +1,48 @@
 <!-- Olivier Godio — https://github.com/oliviergodio-art/turnaround-programmes — CC BY-SA 4.0 -->
 
-# Turnaround de programmes industriels
+# Reprendre un programme industriel qui dérive
 
-> Reprendre en vol un programme industriel en dérive — sans couper les moteurs.
+Un programme en dérive ne s'arrête pas le temps qu'on le répare : les livraisons continuent, les équipes aussi. Le reprendre, c'est reprendre les commandes d'un avion en vol, sans couper les moteurs.
 
-**Ce que c'est.** Une méthode de reprise — le *PMO inversé* — et des cas de pattern, tirés de programmes industriels réels, anonymisés et fusionnés. Publié en libre.
+## Votre programme dérive si…
 
-**Pour qui.** Chefs de programme, directeurs de projet, managers de transition, dirigeants de PME industrielle qui héritent d'un programme qui dérive et n'ont pas de manuel pour le reprendre.
+- Les dates ne concordent plus d'un document à l'autre.
+- Les alertes sont discutées, mais aucune décision ne redescend.
+- Chaque crise est éteinte, et la suivante arrive par surprise.
+- Le reporting existe, mais personne ne sait dire quelle décision chaque indicateur permet.
+- On défend le plan, alors que plus personne ne parle de l'objectif.
 
-**Ce que ce n'est pas.** Ni un framework certifiant, ni une méthode de gestion de projet en régime nominal, ni un recueil de cas clients : aucune situation décrite ici n'est identifiable, et c'est voulu.
+Un seul de ces signes mérite un regard extérieur. Trois ensemble, et le programme n'est plus piloté.
 
-## Pourquoi « PMO inversé »
+## Des situations réelles
 
-Le PMO classique contrôle depuis le haut : il collecte, consolide, rapporte. Sur un programme en dérive, cette mécanique produit du reporting sur une réalité que plus personne ne pilote. Le PMO inversé part du terrain — de ce que les équipes savent déjà et que le reporting ne dit pas — pour rebâtir le pilotage. On pilote et on structure en même temps, en vol.
+Quatre cas, tirés de programmes industriels. Chacun fusionne plusieurs situations : aucun programme n'est identifiable.
 
-## Contenu
+- [Ce qui fait qu'une gouvernance entend](cas/01-gouvernance-qui-entend.md) : trois alertes, trois sorts différents.
+- [Une mission pour des symptômes](cas/02-une-mission-pour-des-symptomes.md) : faire émerger le vrai problème, et savoir quand escalader.
+- [Les voyants rouges après l'atterrissage](cas/03-voyants-rouges-apres-atterrissage.md) : une crise vient d'être résolue, comment éviter la suivante.
+- [La quête principale et les quêtes annexes](cas/04-quete-principale-quetes-annexes.md) : ce qu'il faut ajouter au mandat pour réussir.
 
-- [`methode/`](methode/) — la méthode, étape par étape.
-- [`cas/`](cas/) — les cas de pattern : un mécanisme de dérive, ce qu'il produit, comment on le reprend. Chaque cas fusionne plusieurs situations réelles ; aucun ne décrit un programme en particulier.
+## Qui écrit
 
-**État : v0, en construction.** Premier contenu attendu fin 2026. Une question, un retour, une situation à confronter à la méthode : ouvrez une *issue*.
+Olivier Godio, manager de transition. Je reprends des programmes industriels en dérive, là où les opérations et les systèmes d'information se croisent.
 
-## Comment citer
+- Un programme sous pénalités : un mois de retard rattrapé.
+- Une filiale lancée à l'étranger, sur un métier neuf.
+- Une transformation SI qui touche la production, reprise en cours de route.
 
-Olivier Godio, *Turnaround de programmes industriels*, https://github.com/oliviergodio-art/turnaround-programmes — CC BY-SA 4.0.
+## La méthode
 
-## Licence
+Quatre phases, une page : [reprendre un programme qui dérive](methode/README.md). Les objectifs tiennent, le plan bouge.
 
-[CC BY-SA 4.0](LICENSE) — libre de réutiliser, adapter et redistribuer, à deux conditions : citer l'auteur, et partager toute version dérivée sous la même licence.
+## Licence et citation
+
+[CC BY-SA 4.0](LICENSE) : libre de réutiliser et d'adapter, en citant l'auteur et en partageant sous la même licence.
+
+Olivier Godio, *Turnaround de programmes industriels*, https://github.com/oliviergodio-art/turnaround-programmes
 
 ---
 
 ## English abstract
 
-A field method (the *inverted PMO*) and pattern cases for taking over industrial programmes that are drifting — recovering in flight, without shutting the engines down. Written in French, from real industrial programmes, anonymised and merged so that no single programme is identifiable. Free under CC BY-SA 4.0: reuse and adapt, credit the author, share alike.
+Field cases and a one-page method for taking over industrial programmes that are drifting, recovering them in flight. Written in French by a transition manager, from real programmes, anonymised and merged. Free under CC BY-SA 4.0.
