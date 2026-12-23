@@ -16,8 +16,9 @@ Un seul de ces signes mérite un regard extérieur. Trois ensemble, et le progra
 
 ## Des situations réelles
 
-Quatre cas, tirés de programmes industriels. Chacun fusionne plusieurs situations : aucun programme n'est identifiable.
+Cinq cas, tirés de programmes industriels. Le premier est un cas réel, anonymisé. Les quatre autres fusionnent plusieurs situations.
 
+- [On cherchait un coupable, c'était le processus](cas/05-on-cherchait-un-coupable.md) : un projet en retard, exposé à des pénalités, et la date tenue.
 - [Ce qui fait qu'une gouvernance entend](cas/01-gouvernance-qui-entend.md) : trois alertes, trois sorts différents.
 - [Une mission pour des symptômes](cas/02-une-mission-pour-des-symptomes.md) : faire émerger le vrai problème, et savoir quand escalader.
 - [Les voyants rouges après l'atterrissage](cas/03-voyants-rouges-apres-atterrissage.md) : une crise vient d'être résolue, comment éviter la suivante.
@@ -27,9 +28,10 @@ Quatre cas, tirés de programmes industriels. Chacun fusionne plusieurs situatio
 
 Olivier Godio, manager de transition. Je reprends des programmes industriels en dérive, là où les opérations et les systèmes d'information se croisent.
 
-- Un programme sous pénalités : un mois de retard rattrapé.
+- Un projet en retard d'un mois, pas encore démarré : livré à la date prévue, sans pénalité.
+- Un programme de plusieurs projets : marge doublée.
+- Une transformation SI qui touche la production, reprise au pied levé : des plans rétablis, un cap redonné. Mission en cours.
 - Une filiale lancée à l'étranger, sur un métier neuf.
-- Une transformation SI qui touche la production, reprise en cours de route.
 
 ## La méthode
 
@@ -45,4 +47,4 @@ Olivier Godio, *Turnaround de programmes industriels*, https://github.com/olivie
 
 ## English abstract
 
-Field cases and a one-page method for taking over industrial programmes that are drifting, recovering them in flight. Written in French by a transition manager, from real programmes, anonymised and merged. Free under CC BY-SA 4.0.
+Field cases and a one-page method for taking over industrial programmes that are drifting, recovering them in flight. Written in French by a transition manager, from real programmes, anonymised. Free under CC BY-SA 4.0.

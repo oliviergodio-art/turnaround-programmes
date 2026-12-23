@@ -28,6 +28,8 @@ La deuxième alerte a profité d'un précédent : la gouvernance avait déjà pa
 
 **Demander un retour, pas seulement alerter.** Qu'est-ce qui a été décidé, qui le porte, et quand le saura-t-on ? Un silence n'est ni un accord ni un refus.
 
+**Changer de chemin plutôt que répéter.** Quand une alerte ne passe pas, la redire ne suffit pas. On cherche qui, autour du décideur ou à l'extérieur, est concerné par le risque et peut le porter avec soi.
+
 **Chercher ce qui est acceptable.** Un plan juste que la gouvernance refuse ne sera pas appliqué. On construit avec elle ce qu'elle peut accepter, et on dit clairement quel risque demeure.
 
 **Utiliser le précédent pour décider, jamais pour avoir raison.** Le « je vous l'avais dit » use la gouvernance et isole celui qui alerte.

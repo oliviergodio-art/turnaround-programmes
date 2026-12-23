@@ -10,8 +10,10 @@ Cette méthode s'adresse à celui qui reprend un programme en dérive, sous mand
 
 *Ordre de grandeur : une semaine.*
 
-- **Ce qu'on fait.** On écoute, dans les réunions qui existent déjà. On revient au contrat. On repère qui fait quoi, et comment une information arrive jusqu'à une décision. On note ses questions, et on résout seul celles qui peuvent l'être.
-- **Ce qu'on ne fait pas.** Ni diagnostic, ni nouveau rituel, ni attentes exprimées. Une exception : une crise en cours, qu'on aide à résoudre.
+- **S'il y a le feu, on l'éteint d'abord, avec l'équipe et non à sa place.** C'est aussi là qu'on comprend le plus vite : qui fait avancer les choses, qui travaille bien avec qui, et sur quels appuis le programme pourra compter.
+- **Ce qu'on fait.** On écoute, dans les réunions qui existent déjà. On revient à ce qui a été convenu. On repère qui fait quoi, et comment une information arrive jusqu'à une décision. On note ses questions, et on résout seul celles qui peuvent l'être.
+- **On compare trois choses : ce qui est convenu, ce qui est demandé, ce qui est réellement fait.** Avec un client, ce qui est convenu, c'est le contrat. Un projet interne n'en a pas : les objectifs ratifiés par le sponsor en tiennent lieu. Chaque écart a un coût, et quelqu'un le paie déjà. Le travail non prévu n'est pas interdit. Il doit être visible, décidé, et servir les deux parties.
+- **Ce qu'on ne fait pas.** Ni diagnostic, ni nouveau rituel, ni attentes exprimées.
 - **Ce qu'on produit.** Un rapport d'étonnement : périmètre, acteurs, premiers objectifs, doutes, opportunités, premières pistes.
 - **On passe à la suite quand** on connaît les premiers objectifs, le vocabulaire et la culture de l'entreprise.
 

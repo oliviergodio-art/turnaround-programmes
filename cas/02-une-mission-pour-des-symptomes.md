@@ -24,7 +24,7 @@ Un jalon est le bon moment pour ressortir les risques, surtout lorsque le contra
 
 Si rien ne bouge, une réunion d'escalade expose clairement le sujet, tant qu'une décision reste possible. Le moment peut paraître dramatique. C'est le dernier effort consacré à prévenir.
 
-Ensuite, l'énergie change d'objet. Une équipe s'embarque, elle ne se tire pas. Si toutes les façons de convaincre ont échoué, insister revient à porter seul le programme jusqu'au bout. Il faut parfois laisser le mur arriver et préparer le rebond, à partir des impacts identifiés dans l'analyse de risques.
+Ensuite, l'énergie change d'objet. Une équipe s'embarque, elle ne se tire pas. Si toutes les façons de convaincre ont échoué, insister revient à porter seul le programme jusqu'au bout. Le sponsor a été alerté. Mais parfois, il ne mesure le risque qu'en voyant le mur arriver. On prépare alors le rebond, à partir des impacts identifiés dans l'analyse de risques.
 
 Cette position est inconfortable. Elle n'est défendable que si l'alerte a été donnée, clairement et à temps.
 
