@@ -30,8 +30,8 @@ Olivier Godio, manager de transition. Je reprends des programmes industriels en 
 
 - Un projet en retard d'un mois, pas encore démarré : livré à la date prévue, sans pénalité.
 - Un programme de plusieurs projets : marge doublée.
-- Une transformation SI qui touche la production, reprise au pied levé : des plans rétablis, un cap redonné. Mission en cours.
-- Une filiale lancée à l'étranger, sur un métier neuf.
+- Une transformation SI qui touche la production, reprise au pied levé : un plan chiffré avec les équipes, un goulet de ressources mis au jour, des objectifs et des priorités revus par la gouvernance. Mission de transition en cours.
+- Une filiale lancée à l'étranger, sur un métier neuf : à l'équilibre à mon départ, largement rentable aujourd'hui.
 
 ## La méthode
 
