@@ -26,12 +26,12 @@ Cinq cas, tirés de programmes industriels. Le premier est un cas réel, anonymi
 
 ## Qui écrit
 
-Olivier Godio, manager de transition. Je reprends des programmes industriels en dérive, là où les opérations et les systèmes d'information se croisent.
+Olivier Godio, manager de transition. Je reprends des programmes industriels en dérive, là où les opérations et les systèmes d'information se croisent. J'ai mené le projet et le programme ci-dessous en mission externe, comme manager de projet, et la filiale comme salarié.
 
-- Un projet en retard d'un mois, pas encore démarré : livré à la date prévue, sans pénalité.
-- Un programme de plusieurs projets : marge doublée.
-- Une transformation SI qui touche la production, reprise au pied levé : un plan chiffré avec les équipes, un goulet de ressources mis au jour, des objectifs et des priorités revus par la gouvernance. Mission de transition en cours.
+- Un projet d'un an, en retard d'un mois et pas encore démarré : date contractuelle tenue, sans pénalité.
+- Un programme de cinq à six projets : marge doublée.
 - Une filiale lancée à l'étranger, sur un métier neuf : à l'équilibre à mon départ, largement rentable aujourd'hui.
+- Une transformation SI qui touche la production : mission de transition en cours.
 
 ## La méthode
 
