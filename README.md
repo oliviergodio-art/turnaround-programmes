@@ -19,10 +19,10 @@ Un seul de ces signes mérite un regard extérieur. Trois ensemble, et le progra
 Cinq cas, tirés de programmes industriels. Le premier est un cas réel, anonymisé. Les quatre autres fusionnent plusieurs situations.
 
 - [On cherchait un coupable, c'était le processus](cas/05-on-cherchait-un-coupable.md) : un projet en retard, exposé à des pénalités, et la date tenue.
-- [Ce qui fait qu'une gouvernance entend](cas/01-gouvernance-qui-entend.md) : trois alertes, trois sorts différents.
 - [Une mission pour des symptômes](cas/02-une-mission-pour-des-symptomes.md) : faire émerger le vrai problème, et savoir quand escalader.
 - [Les voyants rouges après l'atterrissage](cas/03-voyants-rouges-apres-atterrissage.md) : une crise vient d'être résolue, comment éviter la suivante.
 - [La quête principale et les quêtes annexes](cas/04-quete-principale-quetes-annexes.md) : ce qu'il faut ajouter au mandat pour réussir.
+- [Ce qui fait qu'une gouvernance entend](cas/01-gouvernance-qui-entend.md) : trois alertes, trois sorts différents.
 
 ## Qui écrit
 

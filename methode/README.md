@@ -27,7 +27,7 @@ Cette méthode s'adresse à celui qui reprend un programme en dérive, sous mand
 
 ## 3. Pré-relance
 
-- **Ce qu'on fait.** On enchaîne les objectifs intermédiaires, puis on les confronte à ceux qui feront le travail. On cherche les frictions là où les métiers se croisent. Chaque doute devient un risque formulé, avec un responsable, une date et un seuil, ou il est fermé.
+- **Ce qu'on fait.** On enchaîne les objectifs intermédiaires, on repère le chemin critique et ce qui peut lui redonner de l'air, puis on les confronte à ceux qui feront le travail. On cherche les frictions là où les métiers se croisent. Chaque doute devient un risque formulé, avec un responsable, une date et un seuil, ou il est fermé.
 - **Ce qu'on ne fait pas.** Convoquer un lancement dont l'engagement n'est pas acquis.
 - **On passe à la suite quand** le programme est relancé devant tous, avec un plan, des jalons, des rôles et des risques déjà connus des intéressés.
 
